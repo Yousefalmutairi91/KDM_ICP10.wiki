@@ -42,7 +42,8 @@ I built 4 models with different layers. I have added one more model and changed 
 Evaluation of Model & Prediction:
 ![](https://github.com/Yousefalmutairi91/KDM_ICP10/blob/main/Screenshots/9.png)
 
-![](https://github.com/Yousefalmutairi91/KDM_ICP10/blob/main/Screenshots/10.png)
+
+![](https://github.com/Yousefalmutairi91/KDM_ICP10/blob/main/Screenshots/10.PNG)
 
 ## d. Video link
 
