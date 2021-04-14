@@ -48,8 +48,8 @@ In this screenshot, I have amended the value of some hyperparameters in order to
 
 Note: here is the result when I dropped one more layer(2 layers)= 0.9163888692855835 _(I forgot to add the Test accuracy result on the table above.)_
 
-## d. Video link
+## d. [Video link](https://drive.google.com/file/d/1H918UDGfWPA2foeiP-wyqnJLC-IkZrj7/view?usp=sharing)
 
 
 ## e. Conclusion
-
+I have successfully implemented the ICP10! I learned how to analyze a given dataset using the Deep Learning technique such as neural network which we use to perform this ICP and to build a deep learning model.
