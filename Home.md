@@ -46,6 +46,8 @@ Evaluation of Model & Prediction:
 In this screenshot, I have amended the value of some hyperparameters in order to compare the Test accuracy result with the original model. 
 ![](https://github.com/Yousefalmutairi91/KDM_ICP10/blob/main/Screenshots/10.PNG)
 
+Note: here is the result when I dropped one more layer(2 layers)= 0.9163888692855835 _(I forgot to add the Test accuracy result on the table above.)_
+
 ## d. Video link
 
 
